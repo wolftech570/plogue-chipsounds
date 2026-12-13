@@ -66,3 +66,4 @@ Save the patch with Ctrl+S, then copy the preset file to the same user preset fo
 Plogue and Chipsounds are trademarks of Plogue Art et Technologie, Inc. Chip names are referenced for compatibility description only and remain the property of their respective owners.
 
 <!-- m:644ad2eabb -->
+
